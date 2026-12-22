@@ -1,99 +1,152 @@
 # LibreDesk – Enterprise GRC & Information Security Assessment
 
-A practical, evidence-based Governance, Risk and Compliance (GRC) portfolio project focused on information security risk management, ISO/IEC 27001:2022 and cybersecurity compliance.
+A practical, evidence-based Governance, Risk and Compliance (GRC) portfolio project focused on information security risk management and ISO/IEC 27001:2022 assessment of the open-source LibreDesk platform.
 
 ## Project Overview
 
-This project evaluates the security and governance considerations of LibreDesk, an open-source customer support application, within a defined hypothetical self-hosted organisational deployment.
+This project demonstrates a structured GRC assessment of a hypothetical self-hosted LibreDesk deployment.
 
-The assessment demonstrates how a GRC analyst identifies information assets, evaluates potential threats, develops risk scenarios and maps security requirements to recognised frameworks.
+It brings together information asset management, threat identification, risk assessment, risk treatment planning, ISO 27001 assessment, evidence tracking and remediation management.
 
-**Assessment owner:** Anshuman Sharma
-
-**Primary framework:** ISO/IEC 27001:2022
-
-**Supporting frameworks:** NIST CSF 2.0, NIST SP 800-53 Rev. 5, CIS Controls, SOC 2 and relevant privacy requirements.
-
-## Project Objectives
-
-- Identify and classify information assets.
-- Develop a structured threat and vulnerability register.
-- Perform information security risk assessments.
-- Evaluate inherent and residual risks.
-- Develop risk treatment recommendations.
-- Assess relevant ISO 27001 requirements and Annex A controls.
-- Map relevant cybersecurity and privacy frameworks.
-- Develop audit evidence and control testing documentation.
+The objective is to demonstrate how a GRC analyst can organise and document an information security assessment using practical registers and governance reports.
 
 ## Assessment Scope
 
-The project focuses on LibreDesk and a hypothetical self-hosted reference deployment.
+The assessment covers:
 
-The assessment uses publicly available application documentation, repository information and explicitly identified assumptions.
+- Information asset inventory and classification
+- Threat and vulnerability scenario identification
+- Information security risk assessment
+- Risk treatment planning
+- ISO/IEC 27001:2022 Clauses 4–10 assessment
+- ISO/IEC 27001:2022 Annex A assessment (93 controls)
+- Statement of Applicability (SoA)
+- Evidence register
+- Findings and remediation tracking
 
-It does not represent an audit of LibreDesk's maintainers, a penetration test, an official certification assessment or a verified production deployment.
+## Project Deliverables
 
-## Completed Deliverables
+### Master Assessment Register
 
-| Deliverable | Status |
-|---|---|
-| Project Overview | Completed |
-| Source Register | Completed |
-| Assumptions & Limitations | Completed |
-| Risk Assessment Methodology | Draft completed |
-| Asset Inventory | Completed – 14 assets |
-| Threat & Vulnerability Register | Completed – 15 scenarios |
-| Risk Register | Planned |
-| Risk Treatment Plan | Planned |
-| ISO 27001 Assessment | Planned |
+`00-Master-Register/`
 
-## Risk Assessment Approach
+The central Excel workbook containing the assessment registers, risk information, control assessments, evidence and findings.
 
-The project uses a documented 5 × 5 likelihood and impact methodology.
+### Project Governance
 
-Risk Score = Likelihood × Impact
+`01-Project-Governance/`
 
-Risk ratings:
+Project charter and assessment scope documentation.
 
-- 1–4: Low
-- 5–9: Moderate
-- 10–16: High
-- 17–25: Critical
+### Asset Management
 
-These are project-defined criteria and not mandatory ISO-prescribed scoring thresholds.
+`02-Asset-Management/`
 
-## Repository Structure
+Information asset identification and classification materials.
 
-- `00-Master-Register/` – Master assessment workbook.
-- `01-Project-Governance/` – Project governance documentation.
-- `02-Asset-Management/` – Asset inventory.
-- `03-Threat-Vulnerability/` – Threat and vulnerability assessment.
-- `04-Risk-Management/` – Risk methodology and future risk deliverables.
-- `05-ISO-27001/` – ISO 27001 compliance assessment.
-- `06-Framework-Mapping/` – Supporting framework mappings.
-- `07-Privacy-Compliance/` – Privacy assessments.
-- `08-ITGC-and-Audit/` – ITGC and audit documentation.
-- `09-Dashboard-and-Reports/` – Dashboards and final reports.
-- `10-Evidence-and-References/` – Evidence index and references.
+### Threat & Vulnerability
 
-## Assessment Limitations
+`03-Threat-Vulnerability/`
 
-All conclusions will distinguish documented facts, assumptions, analyst judgements and independently verified findings.
+Threat scenarios, potential weaknesses and validation procedures.
 
-No production configuration, vulnerability or control effectiveness is claimed as verified without appropriate evidence.
+### Risk Management
 
-## Project Status
+`04-Risk-Management/`
 
-**Release:** v0.1 – Initial GRC Assessment Documentation
+Information Security Risk Assessment Methodology (GRC-RM-001).
 
-This project is an ongoing practical learning and portfolio exercise.
+### ISO 27001
+
+`05-ISO-27001/`
+
+ISO/IEC 27001:2022 assessment report and supporting materials.
+
+### Framework Mapping
+
+`06-Framework-Mapping/`
+
+Framework mapping materials and supporting references.
+
+### Privacy Compliance
+
+`07-Privacy-Compliance/`
+
+Privacy and regulatory compliance research materials.
+
+### ITGC & Audit
+
+`08-ITGC-and-Audit/`
+
+Findings, remediation recommendations and audit-related documentation.
+
+### Reports
+
+`09-Dashboard-and-Reports/`
+
+Executive GRC assessment report and project reporting materials.
+
+### Evidence & References
+
+`10-Evidence-and-References/`
+
+Evidence references and supporting source documentation.
+
+## Assessment Snapshot
+
+The preliminary assessment includes:
+
+| Assessment Area | Coverage |
+|---|---:|
+| Information assets | 14 |
+| Threat scenarios | 15 |
+| Information security risks | 15 |
+| Risk treatment actions | 17 |
+| ISO 27001 Clauses 4–10 requirements | 30 |
+| ISO 27001 Annex A controls | 93 |
+| Evidence records | 20 |
+| Findings | 14 |
+
+These figures describe the current documented assessment scope, not independently verified security performance.
+
+## Assessment Approach
+
+The project uses a structured risk-based approach:
+
+1. Identify information assets and their importance.
+2. Identify relevant threats and potential weaknesses.
+3. Document risk scenarios and assess inherent risk.
+4. Define treatment actions and proposed control mappings.
+5. Assess ISO 27001 requirements and Annex A controls.
+6. Document applicability decisions in the Statement of Applicability.
+7. Track supporting evidence and outstanding gaps.
+8. Record findings and proposed remediation activities.
+
+## Important Assessment Limitations
+
+This is an independent educational and portfolio assessment of a hypothetical self-hosted reference deployment.
+
+- It is not an official assessment conducted by LibreDesk maintainers.
+- It is not a certification audit or penetration test.
+- No production customer data or production credentials are used.
+- Deployment-specific configurations and control effectiveness require validation.
+- No control is claimed as implemented and evidence-verified without supporting evidence.
+- Proposed owners, responsibilities and treatment actions are subject to confirmation.
+- Findings represent documented gaps or unverified control conditions, not necessarily confirmed vulnerabilities.
 
 ## Official References
 
-- [LibreDesk GitHub](https://github.com/abhinavxd/libredesk)
+- [LibreDesk GitHub Repository](https://github.com/abhinavxd/libredesk)
 - [LibreDesk Documentation](https://docs.libredesk.io/)
-- [ISO/IEC 27001](https://www.iso.org/standard/27001)
+- [LibreDesk Support Documentation](https://support.libredesk.io/en/articles/introduction)
+- [ISO/IEC 27001:2022](https://www.iso.org/standard/27001)
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
+
+## Project Status
+
+**Current release:** v0.2 – Risk Register & Treatment Plan
+
+This project is an ongoing practical GRC learning and portfolio exercise. The current documentation expands the initial assessment with ISO 27001 assessment materials, governance documentation, evidence tracking and findings management.
 
 ---
 
